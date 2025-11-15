@@ -1,0 +1,52 @@
+header {
+    top: 0;
+    position: fixed;
+    width: 100%;
+    height: 8vh;
+    padding: 0 3rem;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;
+    z-index: 999;
+}
+
+header.scroll {
+    background-color: #fff;
+}
+
+header nav {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+}
+
+header .logo {
+    font-family: 'Akira';
+    font-size: 2.5rem;
+}
+
+header .logo span {
+    font-family: 'Akira';
+    color: var(--color-primary);
+    font-size: 2.5rem;
+}
+
+header nav .nav-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    transition: all 0.2s ease-out;
+}
+
+header nav .nav-link:hover {
+    padding: 0.5rem 1rem;
+    background-color: var(--color-bg);
+    filter: invert(1);
+}
+
+header span {
+    font-size: 1.3rem;
+    font-family: 'Quick';
+}

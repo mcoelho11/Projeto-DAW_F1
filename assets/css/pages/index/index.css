@@ -1,0 +1,8 @@
+@import 'partials/header.css';
+@import 'partials/style.css';
+@import 'partials/main.css';
+
+@import '../equipes/equipe.css';
+@import '../login/login.css';
+@import '../../global/global.css';
+
